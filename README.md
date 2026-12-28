@@ -109,9 +109,9 @@ The database documentation and diagrams were created using Mermaid for better vi
 
 To install the project, follow these steps:
 
-1. Copy the `.env-example` file to `.env` and configure it with your environment-specific settings:
+1. Copy the `.env.example` file to `.env` and configure it with your environment-specific settings:
    ```bash
-   cp .env-example .env
+   cp .env.example .env
    ```
 2. Edit the .env file to set the following variables:
 
@@ -286,9 +286,9 @@ A documentação e os diagramas do banco de dados foram criados usando Mermaid p
 
 Para instalar o projeto, siga estas etapas:
 
-1. Copie o arquivo `.env-example` para `.env` e configure-o com suas configurações específicas do ambiente:
+1. Copie o arquivo `.env.example` para `.env` e configure-o com suas configurações específicas do ambiente:
    ```bash
-   cp .env-example .env
+   cp .env.example .env
    ```
 2. Edite o arquivo .env para definir as seguintes variáveis:
 
@@ -358,7 +358,7 @@ Para realizar limpeza opcional e evitar possíveis conflitos, você pode executa
 - **Documentação da API Swagger**: A documentação da API Swagger pode ser acessada em http://localhost:3004/docs/. Isso fornece informações detalhadas sobre os endpoints da API e como usá-los.
 
 ![Documentação Swagger](./public/Swagger.png)
-Você pode visualizar a documentação da API Swagger[here](http://localhost:3000/docs/). (infelizmente não foi traduzido).
+Você pode visualizar a documentação da API Swagger [aqui](http://localhost:3004/docs/). (infelizmente não foi traduzido).
 
 - **Adminer**: O Adminer está disponível para gerenciamento interno do banco de dados em http://localhost:8091. Esta ferramenta permite que você gerencie e interaja com o banco de dados diretamente.
 
